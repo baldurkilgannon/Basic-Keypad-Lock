@@ -109,7 +109,7 @@ module tb_keypad_lock_v1;
  
         pass = 0; fail = 0;
         clk = 0; keys = 0; star = 0; hash = 0;
-        set_code(2, 4, 1, 3);
+        set_code(1, 9, 8, 4);
  
         // Power-up
         por = 1; #20 por = 0; #20;
