@@ -15,6 +15,11 @@
 // breadboard they are active-low.  This is probably fine.
 //
 // States (Q2 Q1 Q0): 000 S0, 001 S1, 010 S2, 011 S3, 100 S4 (open).
+//
+// https://www.amazon.com/dp/096503917X this is the book I used as reference
+// it is old, you can tell by the smell
+// I also used google a bunch, gemini was not as helpful as you'd think
+//
 // ============================================================================
 
 module keypad_lock (
