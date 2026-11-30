@@ -11,3 +11,5 @@ This project taught me numerous lessons. One is that you can overthink something
 1\. https://www.sparkfun.com/cherry-mx-switch-breakout.html
 
 2\. https://forum.digikey.com/t/switch-bounce-in-mechanical-switch-and-debounce-circuit/14231
+
+![Project photo](https://github.com/user-attachments/assets/d66a3fcf-6642-4314-8383-32cbba50e9f2)
