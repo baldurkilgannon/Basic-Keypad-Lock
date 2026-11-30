@@ -5,6 +5,8 @@ The lock uses 12 breakout boards for Cherry MX-style mechanical key switches, ar
 
 The main drawback is that the code’s only protection is physical: anyone with access to the inside of the enclosure can read or change the DIP switches. The alternatives were rotary switches. The 2P10T switches are expensive and bulky, and the cheaper 1P12T switches are still large and difficult to panel-mount, so the readable code was accepted as a reasonable risk. Other known limitations: there is no key-mashing detection, no limit on guessing attempts, and no mechanical backup entry, so a power failure while locked leaves the owner locked out. Presses shorter than about 10 ms are ignored by the debounce circuit. Electrical noise could also push the circuit into an unused “illegal” state, which would leave the lock open until * or # is pressed.
 
+[Watch Video](https://github.com/baldurkilgannon/Basic-Keypad-Lock/releases/download/release/Flow_VID_20261121_231833_02_000.mp4)
+
 [Semester Project Report](https://github.com/baldurkilgannon/Basic-Keypad-Lock/blob/main/project-turnin/project.md)
 
 ![State Diagram](https://github.com/user-attachments/assets/9554fa75-3367-4462-b474-a6b459049f41)
