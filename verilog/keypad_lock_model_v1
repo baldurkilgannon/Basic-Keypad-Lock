@@ -5,7 +5,6 @@
 // Things I haven't made:
 //   * No add-ons: no mash detector, no illegal-state clear, and * and #
 //     BOTH clear the lock (even while it is open).
-//   * Code set by four jumpers (one per code position), not DIP switches.
 //   * The next-state logic is written gate by gate, exactly as wired on the
 //     state board, so this file also checks the K-map equations.
 //   * The output is Q2 itself (green LED on when Q2 = 1).
@@ -24,10 +23,10 @@ module keypad_lock (
     input  [9:0] keys,       // digit keys: keys[0] = key 0 ... keys[9] = key 9
     input        star,       // * key (1 = pressed)
     input        hash,       // # key (1 = pressed)
-    input  [9:0] bank1,      // code jumper for the 1st digit (one bit set)
-    input  [9:0] bank2,      // code jumper for the 2nd digit
-    input  [9:0] bank3,      // code jumper for the 3rd digit
-    input  [9:0] bank4,      // code jumper for the 4th digit
+    input  [9:0] bank1,      // bank input for the 1st digit (one bit set)
+    input  [9:0] bank2,      // bank input for the 2nd digit
+    input  [9:0] bank3,      // bank input for the 3rd digit
+    input  [9:0] bank4,      // bank input for the 4th digit
     output [2:0] state_out,  // Q2 Q1 Q0
     output       green_led,  // on while open   (LED on Q2_n)
     output       red_led     // on while locked (LED on Q2)
@@ -57,8 +56,8 @@ module keypad_lock (
     wire match = t0 | t1 | t2 | t3;
 
     // ---- Core (strip 1 on da breadboard): valid press ----
-    wire ok = 1'b1;          // OK row: held high by its pull-up in Version 1
-    wire v  = match & ok;    // U3 pin 11
+    wire ok = 1'b1;          // OK row: held high by its pull-up in this version
+    wire v  = match & ok;    // 74LS08 pin 11 using creative names
 
     // ---- Next-state gates (state board) ----
     // state machines are still new but I think I worked out the validity of it by hand
