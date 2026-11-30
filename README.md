@@ -10,8 +10,10 @@ The main drawback is that the code’s only protection is physical: anyone with 
 [Semester Project Report](https://github.com/baldurkilgannon/Basic-Keypad-Lock/blob/main/project-turnin/project.md)
 
 ![State Diagram](https://github.com/user-attachments/assets/9554fa75-3367-4462-b474-a6b459049f41)
+State Diagram created at [draw.io](https://app.diagrams.net/)
 
 ![Keypad Diagram](https://github.com/user-attachments/assets/bb468cec-fe84-4816-9e44-ef60d7f1c1a8)
+SVG created with the help of [Digital](https://github.com/hneemann/Digital)
 
 ## Passive Components
 
