@@ -6,6 +6,10 @@ The project I chose was to construct a 12-key keypad lock made from discrete dig
 
 I committed to a design on paper sketching out a logic diagram for the input circuit, the clear and reset logic, the decoder and the flip-flips. I also used K-maps and the QM method to double-check that the simplification. I then wrote a design in Verilog, and it passed every testbench test. I then made the design decision to implement the design on a breadboard. I learned I would need to implement a debounce filter [2] because this is typically handled in the microcontroller. I combined all the modules together; the key reader to turn a key press into a strobe, a debounce filter, power-on reset, and clear logic, a decoder and the gates to compare key presses against the current digit of the passcode, and the flip-flops and next-state gates.
 
+[Verilog](https://github.com/baldurkilgannon/Basic-Keypad-Lock/blob/main/verilog/keypad_lock_model_v2.v)
+
+[Verilog Test Bench](https://github.com/baldurkilgannon/Basic-Keypad-Lock/blob/main/verilog/keypad_lock_model_v2_TB.v)
+
 This project taught me numerous lessons. One is that you can overthink something simple. The other is that I am not very good at soldering (but I got there). I was convinced I needed an oscillating signal for the key presses to register but the D flip-flops only care about the rising edge of CLK. I also started to make a multi-keypress detector (a mash detector if you will) but it would've been 5 more chips to the project. As a built I also started to realize that with each level of complexity it meant more connections, which meant more to debug and test. So, I simplified as much of the design as I could to control the scope of the project and prevent feature sprawl. This led to a functional, modular, and extensible design that can be expanded if desired.
 
 1\. https://www.sparkfun.com/cherry-mx-switch-breakout.html
