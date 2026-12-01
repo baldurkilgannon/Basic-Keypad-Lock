@@ -4,6 +4,8 @@ Variable order **Q2 Q1 Q0 V**. Don't cares d(9–15): m9 is S4 with V = 1 (impos
 
 ✓ = combined into a larger term · **PI** = prime implicant · *italic* minterms are don't cares · ⊗ = only PI covering that minterm (essential)
 
+Just gonna say it; computa engineers were moving different in the 1950s and this is pretty much the last time I wanna do QM manually.
+
 ## D0 = Σm(1, 5) + d(9–15)
 
 ### Size 1 (minterms)
