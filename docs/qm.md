@@ -50,14 +50,14 @@ Variable order **Q2 Q1 Q0 V**. Don't cares d(9–15): m9 is S4 with V = 1 (impos
 
 | PI | Term | m1 | m5 |
 |---|---|---|---|
-| **`--01`** | Q0′·V (essential) | ⊗ | ⊗ |
+| **`--01`** | Q0'·V (essential) | ⊗ | ⊗ |
 | `1--1` | Q2·V |  |  |
 | `1-1-` | Q2·Q0 |  |  |
 | `11--` | Q2·Q1 |  |  |
 
 **Result:**
 
-**D0 = Q0′ · V**
+**D0 = Q0' · V**
 
 `--01` is the only prime implicant covering m1 and m5, so it is essential and covers everything.
 
@@ -105,17 +105,17 @@ Variable order **Q2 Q1 Q0 V**. Don't cares d(9–15): m9 is S4 with V = 1 (impos
 
 | PI | Term | m3 | m5 |
 |---|---|---|---|
-| **`-011`** | Q1′·Q0·V (essential) | ⊗ |  |
-| **`-101`** | Q1·Q0′·V (essential) |  | ⊗ |
+| **`-011`** | Q1'·Q0·V (essential) | ⊗ |  |
+| **`-101`** | Q1·Q0'·V (essential) |  | ⊗ |
 | `1--1` | Q2·V |  |  |
 | `1-1-` | Q2·Q0 |  |  |
 | `11--` | Q2·Q1 |  |  |
 
 **Result:**
 
-**D1 = Q1′·Q0·V + Q1·Q0′·V = V · (Q1 ⊕ Q0)**
+**D1 = Q1'·Q0·V + Q1·Q0'·V = V · (Q1 ⊕ Q0)**
 
-`-011` is the only cover for m3 and `-101` the only cover for m5, so both are essential. Factoring out V leaves Q1′Q0 + Q1Q0′, which is XOR.
+`-011` is the only cover for m3 and `-101` the only cover for m5, so both are essential. Factoring out V leaves Q1'Q0 + Q1Q0', which is XOR.
 
 ## D2 = Σm(7, 8) + d(9–15)
 
