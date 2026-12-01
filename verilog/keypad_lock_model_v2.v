@@ -33,7 +33,7 @@ module keypad_lock (
     input  [9:0] bank3,      // bank input for the 3rd digit
     input  [9:0] bank4,      // bank input for the 4th digit
     output [2:0] state_out,  // Q2 Q1 Q0
-    output       green_led,  // on while open   (LED on Q2_n)
+    output       green_led,  // on while open   (LED on Q2')
     output       red_led     // on while locked (LED on Q2)
 );
 
@@ -56,7 +56,7 @@ module keypad_lock (
     wire t2 = y2 & |(keys & bank3);
     wire t3 = y3 & |(keys & bank4);
 
-    // 74LS08 combine (M_n is the active-low version of this).
+    // 74LS08 combine (M' is the active-low version of this).
     // this is where the magic happens
     wire match = t0 | t1 | t2 | t3;
 
@@ -70,7 +70,7 @@ module keypad_lock (
     // i also had to look up the operators because I learned C++ in 2000 and went to a UIL competition
     // we got second place
     // 
-    // U4 74LS08 and 74LS86, gate for gate:
+    // U4 (old designator to keep track of the chips) 74LS08 and 74LS86, gate for gate:
     wire d0 = v & ~q[0];     // U4 gate 1: V AND Q0_n            -> D0
     wire x  = q[1] & q[0];   // U4 gate 2: Q1 AND Q0              -> X
     wire p  = q[1] ^ q[0];   // 74LS86 gate 1: Q1 XOR Q0          -> P
@@ -78,7 +78,7 @@ module keypad_lock (
     wire y  = v & x;         // U4 gate 4: V AND X                -> Y
     wire d2 = q[2] ^ y;      // 74LS86 gate 2: Q2 XOR Y           -> D2
 
-    // ---- clear: *, # or power-on reset (U3 gates 2 and 3 -> CLR_n) ----
+    // ---- clear: *, # or power-on reset ----
     wire clr = por | star | hash;
 
     // ---- flippity flops ----
