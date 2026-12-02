@@ -9,7 +9,7 @@ The main drawback is that the code’s only protection is physical: anyone with 
 
 [Semester Project Report](https://github.com/baldurkilgannon/Basic-Keypad-Lock/blob/main/project-turnin/project.md)
 
-![Keypad Diagram](https://github.com/user-attachments/assets/bb468cec-fe84-4816-9e44-ef60d7f1c1a8)
+![Keypad Diagram](https://github.com/user-attachments/assets/a38a4ea9-64dc-4db6-a485-963552b5aa88)
 
 SVG created using [Digital](https://github.com/hneemann/Digital)
 
